@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bede.LotteryGame.Domain", "Bede.LotteryGame.Domain\Bede.LotteryGame.Domain.csproj", "{45014AD0-D222-4568-B143-C059488938E9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bede.LotteryGame.Application", "Bede.LotteryGame.Application\Bede.LotteryGame.Application.csproj", "{45153959-A9DE-444F-B2E9-80603E9E3A4A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bede.LotteryGame.Infrastructure", "Bede.LotteryGame.Infrastructure\Bede.LotteryGame.Infrastructure.csproj", "{C42DCF64-6FD9-4463-A645-4C1436C4FEAE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bede.LotteryGame.ConsoleApp", "Bede.LotteryGame.ConsoleApp\Bede.LotteryGame.ConsoleApp.csproj", "{B6A41658-893A-4607-BDB3-E53788098260}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bede.LotteryGame.Tests", "Bede.LotteryGame.Tests\Bede.LotteryGame.Tests.csproj", "{505E4CB3-48C1-455E-A088-36566B6EBE6A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{45014AD0-D222-4568-B143-C059488938E9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{45014AD0-D222-4568-B143-C059488938E9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{45014AD0-D222-4568-B143-C059488938E9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{45014AD0-D222-4568-B143-C059488938E9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{45153959-A9DE-444F-B2E9-80603E9E3A4A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{45153959-A9DE-444F-B2E9-80603E9E3A4A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{45153959-A9DE-444F-B2E9-80603E9E3A4A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{45153959-A9DE-444F-B2E9-80603E9E3A4A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C42DCF64-6FD9-4463-A645-4C1436C4FEAE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C42DCF64-6FD9-4463-A645-4C1436C4FEAE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C42DCF64-6FD9-4463-A645-4C1436C4FEAE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C42DCF64-6FD9-4463-A645-4C1436C4FEAE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B6A41658-893A-4607-BDB3-E53788098260}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6A41658-893A-4607-BDB3-E53788098260}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6A41658-893A-4607-BDB3-E53788098260}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6A41658-893A-4607-BDB3-E53788098260}.Release|Any CPU.Build.0 = Release|Any CPU
+		{505E4CB3-48C1-455E-A088-36566B6EBE6A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{505E4CB3-48C1-455E-A088-36566B6EBE6A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{505E4CB3-48C1-455E-A088-36566B6EBE6A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{505E4CB3-48C1-455E-A088-36566B6EBE6A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
